@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://toshmatovmuhammad63-ctrl.github.io/platforma/sitemap.xml
