@@ -1,0 +1,1 @@
+Vaqtinchalik fayl o‘chirildi.
